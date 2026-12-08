@@ -1,4 +1,21 @@
-# Bot demo de WhatsApp · NodOpera
+# Bot de WhatsApp para pymes · NodOpera 💬
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white)
+![WhatsApp Cloud API](https://img.shields.io/badge/WhatsApp-Cloud_API-25D366?logo=whatsapp&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare_Tunnel-F38020?logo=cloudflare&logoColor=white)
+
+**Qué es:** un bot de WhatsApp de demostración para negocios pequeños. Toma pedidos (taquería) o agenda
+citas (barbería) y, cuando alguien quiere uno igual, envía el prospecto por correo. Corre con costo
+casi cero sobre la API oficial de Meta, n8n autoalojado en Docker y un túnel de Cloudflare.
+
+> *English summary:* demo WhatsApp bot for small businesses (orders and appointment booking) built on the
+> official WhatsApp Cloud API, self-hosted n8n in Docker and a Cloudflare Tunnel, with lead capture by email.
+
+---
+
+## Guía de operación
 
 Número del bot: **33 1387 1940**. Cualquiera le escribe y prueba, desde su celular, cómo un bot
 **toma un pedido** (Taquería El Nodo) o **agenda una cita** (Barbería Nodo). Al final puede tocar
